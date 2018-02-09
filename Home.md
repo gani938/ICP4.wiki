@@ -17,6 +17,7 @@ Validate user login credentials and then select source and destination languages
 3. Here I am using two java classes for business logic and two XML files for view part.
 4. MainActivity.java file has the logic to validate user credentials. This file is linked to activity_main.xml for view part.
 5. On valid credentials, redirect to another page using this code
+            **sample code**
             Intent redirect = new Intent(MainActivity.this, LanguageSelection.class);
             startActivity(redirect);
 6. The java file for the redirected page is LanguageSelection.java and XML file is language_selection.
@@ -27,7 +28,6 @@ Validate user login credentials and then select source and destination languages
         TextView srcLang = (TextView) findViewById(R.id.src_lang);
         TextView dstLang = (TextView) findViewById(R.id.dst_lang);
         finalLang = srcLang.getText().toString() + "-" + dstLang.getText().toString();
-
         sourceText = sourceTextView.getText().toString();
         String getURL = "https://translate.yandex.net/api/v1.5/tr.json/translate?" +
                 "key=trnsl.1.1.20151023T145251Z.bf1ca7097253ff7e." +
